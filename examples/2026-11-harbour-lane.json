@@ -1,0 +1,11 @@
+{
+  "customer": "Harbour Lane Bakery",
+  "month": "2026-11",
+  "freeTrialUsed": false,
+  "events": [
+    { "type": "trial", "caseId": 101, "verdict": "BUG" },
+    { "type": "trial", "caseId": 102, "verdict": "WORKS AS DESIGNED" },
+    { "type": "appeal", "caseId": 102 },
+    { "type": "trial", "caseId": 103, "verdict": "FEATURE REQUEST" }
+  ]
+}

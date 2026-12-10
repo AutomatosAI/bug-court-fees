@@ -1,0 +1,14 @@
+{
+  "name": "bug-court-fees",
+  "version": "1.0.0",
+  "description": "Works out a Bug Court customer's invoice for one month.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "invoice": "node src/cli.js"
+  }
+}
