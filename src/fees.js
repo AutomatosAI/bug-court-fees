@@ -29,6 +29,12 @@ export function priceEvent(event, counts) {
   if (!VERDICTS.includes(event.verdict)) {
     throw new Error(`Unknown verdict "${event.verdict}" for case ${event.caseId}`);
   }
+  if (event.verdict === 'NEEDS A REPRO') {
+    return {
+      line: { kind: 'verdict', caseId: event.caseId, label: event.verdict, cents: 0 },
+      counts,
+    };
+  }
   if (!counts.freeTrialUsed) {
     return {
       line: { kind: 'verdict', caseId: event.caseId, label: `${event.verdict} (first trial, free)`, cents: 0 },
