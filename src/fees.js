@@ -29,6 +29,8 @@ export function priceEvent(event, counts) {
   if (!VERDICTS.includes(event.verdict)) {
     throw new Error(`Unknown verdict "${event.verdict}" for case ${event.caseId}`);
   }
+  // A trial with a known verdict gets one line.
+  // The first trial is free. Every later one is paid.
   if (!counts.freeTrialUsed) {
     return {
       line: { kind: 'verdict', caseId: event.caseId, label: `${event.verdict} (first trial, free)`, cents: 0 },
