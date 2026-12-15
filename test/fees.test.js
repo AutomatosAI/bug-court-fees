@@ -75,3 +75,8 @@ test('the printed invoice shows the customer, the month and the total', () => {
   assert.match(text, /Month: 2026-11/);
   assert.match(text, /Total: \$7\.00$/);
 });
+
+test('the verdicts section has the heading Verdicts', () => {
+  const text = formatInvoice(invoiceFor([trial(1)]));
+  assert.match(text, /^Verdicts$/m);
+});

@@ -85,7 +85,7 @@ export function formatInvoice(invoice) {
     `Customer: ${invoice.customer}`,
     `Month: ${invoice.month}`,
     '',
-    ...section('Verdicts rendered', 'verdict'),
+    ...section('Verdicts', 'verdict'),
     ...section('Appeals', 'appeal'),
     `Total: ${dollars(invoice.totalCents)}`,
   ].join('\n');
