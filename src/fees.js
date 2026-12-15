@@ -71,7 +71,7 @@ export function buildInvoice({ customer, month, freeTrialUsed = false, events })
   return { customer, month, lines, totalCents };
 }
 
-const dollars = (cents) => `$${Math.trunc(cents / 100)}.${String(cents % 100).padStart(2, '0')}`;
+const formatCents = (cents) => `$${Math.trunc(cents / 100)}.${String(cents % 100).padStart(2, '0')}`;
 
 // Prints an invoice as plain text. The layout rules are in docs/invoice-style.md.
 export function formatInvoice(invoice) {
