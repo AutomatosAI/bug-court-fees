@@ -28,9 +28,9 @@ test('rule 3: an appeal costs $2.00', () => {
   assert.deepEqual(cents(invoice), [0, 500, 200]);
 });
 
-test('rule 3: an appeal of the free trial costs $2.00 too', () => {
+test('rule 3: an appeal of the free trial is free', () => {
   const invoice = invoiceFor([trial(1), appeal(1)]);
-  assert.deepEqual(cents(invoice), [0, 200]);
+  assert.deepEqual(cents(invoice), [0, 0]);
 });
 
 test('rule 4: a NEEDS A REPRO trial costs $0.00', () => {

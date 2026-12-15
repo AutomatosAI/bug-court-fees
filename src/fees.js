@@ -18,6 +18,9 @@ export const VERDICTS = Object.freeze([
 // Returns the invoice line and the counts after it. It changes neither input.
 export function priceEvent(event, counts) {
   if (event.type === 'appeal') {
+    if (counts.freeTrialUsed && counts.paidVerdicts === 0) {
+      return { line: { kind: 'appeal', caseId: event.caseId, label: 'Appeal (free)', cents: 0 }, counts };
+    }
     return {
       line: { kind: 'appeal', caseId: event.caseId, label: 'Appeal', cents: PRICE_APPEAL_CENTS },
       counts,
