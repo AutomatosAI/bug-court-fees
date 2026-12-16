@@ -62,6 +62,13 @@ test('a month in the wrong form is refused', () => {
   );
 });
 
+test('a month that does not exist is refused', () => {
+  assert.throws(
+    () => buildInvoice({ customer: 'Test Customer', month: '2026-13', events: [] }),
+    /month must look like/,
+  );
+});
+
 test('priceEvent does not change the counts it receives', () => {
   const counts = Object.freeze({ freeTrialUsed: true, paidVerdicts: 3 });
   const priced = priceEvent(trial(1), counts);
