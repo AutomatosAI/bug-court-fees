@@ -31,7 +31,7 @@ export function priceEvent(event, counts) {
   }
   if (event.verdict === 'NEEDS A REPRO') {
     return {
-      line: { kind: 'verdict', caseId: event.caseId, label: event.verdict, cents: 0 },
+      line: { kind: 'verdict', caseId: event.caseId, label: `${event.verdict} (not charged)`, cents: 0 },
       counts,
     };
   }
