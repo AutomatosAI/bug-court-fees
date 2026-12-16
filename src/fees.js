@@ -19,7 +19,7 @@ export const VERDICTS = Object.freeze([
 export function priceEvent(event, counts) {
   if (event.type === 'appeal') {
     return {
-      line: { kind: 'appeal', caseId: event.caseId, label: 'Appeal', cents: PRICE_APPEAL_CENTS },
+      line: { kind: 'appeal', caseId: event.caseId, label: 'Appeal fee', cents: PRICE_APPEAL_CENTS },
       counts,
     };
   }
