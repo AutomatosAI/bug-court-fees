@@ -37,6 +37,7 @@ Nobody merges their own fix, and no agent merges at all.
 - **A test for each fix.** Add a test that fails without your change and passes with it. Start its name with the rule number: `rule 5: ...`.
 - **The smallest change.** Change only the lines the fix needs. Do not rename, reorder or reformat other code.
 - **No new dependency.** The program uses only Node.js.
+- **The fix stays in its class.** The first line of the description is `Fix class: Basic` or `Fix class: Standard`. A Basic fix has at most 50 changed lines, tests included. Neither class changes a price rule, a file under `.github/` or `package.json`. The check `fix-size` measures this.
 - **Do not edit a test to make it pass.** If an old test is wrong, say so in the pull request and explain why.
 
 ### Names
