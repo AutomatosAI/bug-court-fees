@@ -17,7 +17,7 @@ node src/cli.js examples/2026-11-harbour-lane.json
 It prints:
 
 ```
-Bug Court invoice
+Invoice from Bug Court
 Customer: Harbour Lane Bakery
 Month: 2026-11
 
