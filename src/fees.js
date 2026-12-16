@@ -56,7 +56,7 @@ export function buildInvoice({ customer, month, freeTrialUsed = false, events })
   if (typeof customer !== 'string' || customer.trim() === '') {
     throw new Error('An invoice needs a customer name');
   }
-  if (!/^\d{4}-\d{2}$/.test(month)) {
+  if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)) {
     throw new Error(`The month must look like 2026-11, got "${month}"`);
   }
   if (!Array.isArray(events)) {
