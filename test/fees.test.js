@@ -75,3 +75,8 @@ test('the printed invoice shows the customer, the month and the total', () => {
   assert.match(text, /Month: 2026-11/);
   assert.match(text, /Total: \$7\.00$/);
 });
+
+test('a NEEDS A REPRO row on the printed invoice says why it is free', () => {
+  const text = formatInvoice(invoiceFor([trial(1, 'NEEDS A REPRO')], true));
+  assert.match(text, /NEEDS A REPRO \(not charged\)\s+\$0\.00/);
+});
