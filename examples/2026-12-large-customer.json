@@ -1,0 +1,1907 @@
+{
+  "customer": "Large Example Customer",
+  "month": "2026-12",
+  "freeTrialUsed": true,
+  "events": [
+    {
+      "type": "trial",
+      "caseId": 1000,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1001,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1002,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1003,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1004,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1005,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1006,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1007,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1008,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1009,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1010,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1011,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1012,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1013,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1014,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1015,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1016,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1017,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1018,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1019,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1020,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1021,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1022,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1023,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1024,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1025,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1026,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1027,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1028,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1029,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1030,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1031,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1032,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1033,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1034,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1035,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1036,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1037,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1038,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1039,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1040,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1041,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1042,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1043,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1044,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1045,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1046,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1047,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1048,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1049,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1050,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1051,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1052,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1053,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1054,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1055,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1056,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1057,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1058,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1059,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1060,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1061,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1062,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1063,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1064,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1065,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1066,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1067,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1068,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1069,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1070,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1071,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1072,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1073,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1074,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1075,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1076,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1077,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1078,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1079,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1080,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1081,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1082,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1083,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1084,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1085,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1086,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1087,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1088,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1089,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1090,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1091,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1092,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1093,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1094,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1095,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1096,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1097,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1098,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1099,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1100,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1101,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1102,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1103,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1104,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1105,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1106,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1107,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1108,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1109,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1110,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1111,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1112,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1113,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1114,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1115,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1116,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1117,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1118,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1119,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1120,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1121,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1122,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1123,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1124,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1125,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1126,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1127,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1128,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1129,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1130,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1131,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1132,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1133,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1134,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1135,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1136,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1137,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1138,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1139,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1140,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1141,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1142,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1143,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1144,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1145,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1146,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1147,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1148,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1149,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1150,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1151,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1152,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1153,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1154,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1155,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1156,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1157,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1158,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1159,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1160,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1161,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1162,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1163,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1164,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1165,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1166,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1167,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1168,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1169,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1170,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1171,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1172,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1173,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1174,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1175,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1176,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1177,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1178,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1179,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1180,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1181,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1182,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1183,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1184,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1185,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1186,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1187,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1188,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1189,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1190,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1191,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1192,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1193,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1194,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1195,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1196,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1197,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1198,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1199,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1200,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1201,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1202,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1203,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1204,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1205,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1206,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1207,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1208,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1209,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1210,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1211,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1212,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1213,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1214,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1215,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1216,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1217,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1218,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1219,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1220,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1221,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1222,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1223,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1224,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1225,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1226,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1227,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1228,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1229,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1230,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1231,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1232,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1233,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1234,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1235,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1236,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1237,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1238,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1239,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1240,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1241,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1242,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1243,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1244,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1245,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1246,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1247,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1248,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1249,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1250,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1251,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1252,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1253,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1254,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1255,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1256,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1257,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1258,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1259,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1260,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1261,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1262,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1263,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1264,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1265,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1266,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1267,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1268,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1269,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1270,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1271,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1272,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1273,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1274,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1275,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1276,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1277,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1278,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1279,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1280,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1281,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1282,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1283,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1284,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1285,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1286,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1287,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1288,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1289,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1290,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1291,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1292,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1293,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1294,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1295,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1296,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1297,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1298,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1299,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1300,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1301,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1302,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1303,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1304,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1305,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1306,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1307,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1308,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1309,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1310,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1311,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1312,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1313,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1314,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1315,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1316,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1317,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1318,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1319,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1320,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1321,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1322,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1323,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1324,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1325,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1326,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1327,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1328,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1329,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1330,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1331,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1332,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1333,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1334,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1335,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1336,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1337,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1338,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1339,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1340,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1341,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1342,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1343,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1344,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1345,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1346,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1347,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1348,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1349,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1350,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1351,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1352,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1353,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1354,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1355,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1356,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1357,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1358,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1359,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1360,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1361,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1362,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1363,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1364,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1365,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1366,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1367,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1368,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1369,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1370,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1371,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1372,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1373,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1374,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1375,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1376,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1377,
+      "verdict": "BUG"
+    },
+    {
+      "type": "trial",
+      "caseId": 1378,
+      "verdict": "WORKS AS DESIGNED"
+    },
+    {
+      "type": "trial",
+      "caseId": 1379,
+      "verdict": "BUG"
+    }
+  ]
+}
