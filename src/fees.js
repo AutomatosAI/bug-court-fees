@@ -81,7 +81,7 @@ export function formatInvoice(invoice) {
     return rows.length === 0 ? [] : [heading, ...rows, ''];
   };
   return [
-    'Bug Court invoice',
+    'Invoice from Bug Court',
     `Customer: ${invoice.customer}`,
     `Month: ${invoice.month}`,
     '',
