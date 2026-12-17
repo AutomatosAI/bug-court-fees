@@ -55,6 +55,10 @@ test('an unknown verdict is refused', () => {
   assert.throws(() => invoiceFor([trial(1, 'GUILTY')]), /Unknown verdict/);
 });
 
+test('a null event is refused with a clear message', () => {
+  assert.throws(() => invoiceFor([null]), /Each event must be an object/);
+});
+
 test('a month in the wrong form is refused', () => {
   assert.throws(
     () => buildInvoice({ customer: 'Test Customer', month: 'November', events: [] }),

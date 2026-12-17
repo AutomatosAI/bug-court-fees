@@ -17,6 +17,9 @@ export const VERDICTS = Object.freeze([
 // Prices one event. `counts` holds what the customer used before this event.
 // Returns the invoice line and the counts after it. It changes neither input.
 export function priceEvent(event, counts) {
+  if (event === null || typeof event !== 'object') {
+    throw new Error('Each event must be an object with a type and a caseId');
+  }
   if (event.type === 'appeal') {
     return {
       line: { kind: 'appeal', caseId: event.caseId, label: 'Appeal', cents: PRICE_APPEAL_CENTS },
