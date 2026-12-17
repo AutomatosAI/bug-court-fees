@@ -61,3 +61,7 @@ The tests use the test runner that comes with Node.js. The same command runs on 
 - From the 10th paid verdict in a month, a verdict costs $4.00.
 
 The full rules, with examples, are in [docs/pricing-rules.md](docs/pricing-rules.md). When this summary and the rules differ, the rules are right.
+
+## Try it
+
+Run `npm run invoice examples/2026-11-harbour-lane.json` to print one invoice.
